@@ -1,1 +1,224 @@
-{"schema":1,"version":"2026-12-02b","guide":[{"title":"1. First start: get the offline AI","steps":["Open the app on Wi-Fi. When asked, tap Recommended (Gemma 4 E2B, about 2.6 GB). Choose Quick start only if your phone is old or storage is tight.","Wait for the download. You can leave the app; if the connection drops it resumes from where it stopped.","When it says Ready, open Sahayak and ask anything. It now works with no internet."]},{"title":"2. Install another model on your phone","steps":["Open Sahayak, then tap the gear (⚙).","In Which brain?, open the list under 📱 On this phone and pick a model.","Read the card: download size, RAM needed, and whether it reads photos 📷 or voice 🎙.","Tap Download and confirm. Use Wi-Fi.","When finished it switches to the new model automatically."]},{"title":"3. Change or remove a model","steps":["Sahayak → ⚙ → pick the model in the list.","Tap Use this model to switch to it, or Delete to free its storage.","Only one model runs at a time. Keep the one that works best for you and delete the rest."]},{"title":"4. MedGemma (needs a free Hugging Face token)","steps":["Create a free account at huggingface.co.","Open the model page shown on the MedGemma card and accept the licence.","Go to huggingface.co/settings/tokens, create a token with Read access, and copy it.","Paste it in the Hugging Face token box on the card, then tap Download."]},{"title":"5. Use a stronger model on your PC (Ollama / LM Studio)","steps":["Phone and PC must be on the same Wi-Fi.","Ollama: on the PC set OLLAMA_HOST=0.0.0.0, run ollama serve, and pull a model (for example ollama pull qwen3.5:9b). LM Studio: Developer → Start Server → switch on Serve on Local Network.","Find the PC's address (Windows: run ipconfig, look for IPv4, for example 192.168.1.10).","In Sahayak ⚙ choose Ollama or LM Studio under 💻 My PC, type the address (for example http://192.168.1.10:11434/v1), tap Find models, choose one, then Save & test."]},{"title":"6. Add a free cloud brain (Gemini)","steps":["Open aistudio.google.com/app/apikey and sign in with Google.","Tap Create API key and copy it.","Sahayak ⚙ → Google Gemini → paste the key → Save & test.","Photos, PDFs and voice then work even on phones that cannot run them offline. Do not send anything that identifies a patient."]},{"title":"7. Get the newest model list","steps":["The app checks for an updated model list once a day when online.","To check now: Sahayak → ❓ → Sync now (or ⚙ → More options → Update list now).","New models and fixed download links then appear without updating the app."]},{"title":"8. Add and share MCQs","steps":["Open Sahayak, then tap 📚.","Under Add MCQs, type or paste questions, tap 🎤 to speak them, or tap 📎 to add a photo or file.","Tap Format with AI. Check each question, tick the correct answer, and tap Save to my bank. Saved questions appear in Quiz.","To share with a friend: type a passphrase, tap Share my MCQs, and send the code by WhatsApp or email. Give your friend the passphrase separately. They paste the code under Import.","To contribute to the shared pool, tap Send my MCQs to the author. Accepted questions are published to everyone after review."]},{"title":"9. Print or save as PDF","steps":["Under any Sahayak answer tap 🖨, then choose Save as PDF or a printer.","For MCQs: Sahayak → 📚 → Print / PDF.","Printing the whole database needs an unlock key. Tap Request a key to email the author, paste the key you receive, and tap Unlock. Keys expire automatically."]}],"faq":[{"q":"Is Sahayak free?","a":"Yes. Offline models and the free cloud options cost nothing. Paid options (such as Claude Haiku) use your own key and your own account."},{"q":"Does it work without internet?","a":"Yes, once a model is downloaded to your phone. Internet is only needed to download models, to use cloud brains, and to sync the model list."},{"q":"Which model should I choose?","a":"Start with Gemma 4 E2B: it runs on most recent phones and reads photos and speech. If your phone has 8 GB+ RAM and you want better answers, try Gemma 4 E4B or Phi-4 mini. For very old phones use Qwen 3 0.6B or Qwen 2.5 1.5B."},{"q":"How much storage do models need?","a":"From about 0.7 GB (Qwen 3 0.6B) to about 4 GB (Gemma 4 E4B, Phi-4 mini). Keep roughly 25% more free space than the download size."},{"q":"The download stopped or is slow.","a":"Stay on Wi-Fi and keep the app open. It resumes automatically after a drop. If it fails repeatedly, tap Download again, then try Sync now to get a newer download link."},{"q":"Why can't it read my photo or voice?","a":"Only models marked 📷 or 🎙 can. Gemma 4 does both. If your current model cannot, switch to Gemma 4 or add a Gemini key."},{"q":"Is my data sent anywhere?","a":"With an offline model, nothing leaves your phone. With a cloud brain, what you type or attach goes directly from your phone to that provider. With a PC brain, it goes to your own PC. We never receive it. Do not enter patient names or identifiers."},{"q":"Can the AI be wrong?","a":"Yes. It is an educational aid, not medical advice. Always check doses against a current source and your hospital protocol. Tap ⚑ under any answer to report a bad one."},{"q":"What does the warning about a changed provider address mean?","a":"The model list now points a provider you saved a key for at a different web address. The provider is switched off until you check the address and tap Trust this address."},{"q":"How do I delete my data?","a":"Sahayak → ❓ → Delete chats & memory, or Remove my API keys. Uninstalling the app removes everything."},{"q":"How do I contact support?","a":"Sahayak → ❓ → Email support. It opens an email to the developer with your app version filled in. Your chats are not attached."},{"q":"Who can see the MCQs I add?","a":"Only you, until you share them. Friends see them only if you send them a code. The shared pool contains only questions the author has reviewed and published."},{"q":"What is an unlock key?","a":"A code from the author that unlocks printing the whole MCQ database for a limited time, then it locks again. Request one with the Request a key button."}]}
+{
+ "schema": 1,
+ "version": "2026-12-22",
+ "guide": [
+  {
+   "title": "1. First start: get the offline AI",
+   "steps": [
+    "Open the app on Wi-Fi. When asked, tap Recommended (Gemma 4 E2B, about 2.6 GB). Choose Quick start only if your phone is old or storage is tight.",
+    "Wait for the download. You can leave the app; if the connection drops it resumes from where it stopped.",
+    "When it says Ready, open Sahayak and ask anything. It now works with no internet."
+   ]
+  },
+  {
+   "title": "2. Install another model on your phone",
+   "steps": [
+    "Open Sahayak, then tap the gear (⚙).",
+    "In Which brain?, open the list under 📱 On this phone and pick a model.",
+    "Read the card: download size, RAM needed, and whether it reads photos 📷 or voice 🎙.",
+    "Tap Download and confirm. Use Wi-Fi.",
+    "When finished it switches to the new model automatically."
+   ]
+  },
+  {
+   "title": "3. Change or remove a model",
+   "steps": [
+    "Sahayak → ⚙ → pick the model in the list.",
+    "Tap Use this model to switch to it, or Delete to free its storage.",
+    "Only one model runs at a time. Keep the one that works best for you and delete the rest."
+   ]
+  },
+  {
+   "title": "4. MedGemma (needs a free Hugging Face token)",
+   "steps": [
+    "Create a free account at huggingface.co.",
+    "Open the model page shown on the MedGemma card and accept the licence.",
+    "Go to huggingface.co/settings/tokens, create a token with Read access, and copy it.",
+    "Paste it in the Hugging Face token box on the card, then tap Download."
+   ]
+  },
+  {
+   "title": "5. Use a stronger model on your PC (Ollama / LM Studio)",
+   "steps": [
+    "Phone and PC must be on the same Wi-Fi.",
+    "Ollama: on the PC set OLLAMA_HOST=0.0.0.0, run ollama serve, and pull a model (for example ollama pull qwen3.5:9b). LM Studio: Developer → Start Server → switch on Serve on Local Network.",
+    "Find the PC's address (Windows: run ipconfig, look for IPv4, for example 192.168.1.10).",
+    "In Sahayak ⚙ choose Ollama or LM Studio under 💻 My PC, type the address (for example http://192.168.1.10:11434/v1), tap Find models, choose one, then Save & test."
+   ]
+  },
+  {
+   "title": "6. Add a free cloud brain (Gemini)",
+   "steps": [
+    "Open aistudio.google.com/app/apikey and sign in with Google.",
+    "Tap Create API key and copy it.",
+    "Sahayak ⚙ → Google Gemini → paste the key → Save & test.",
+    "Photos, PDFs and voice then work even on phones that cannot run them offline. Do not send anything that identifies a patient."
+   ]
+  },
+  {
+   "title": "7. Get the newest model list",
+   "steps": [
+    "The app checks for an updated model list once a day when online.",
+    "To check now: Sahayak → ❓ → Sync now (or ⚙ → More options → Update list now).",
+    "New models and fixed download links then appear without updating the app."
+   ]
+  },
+  {
+   "title": "8. Add and share MCQs",
+   "steps": [
+    "Open Sahayak, then tap 📚.",
+    "Under Add MCQs, type or paste questions, tap 🎤 to speak them, or tap 📎 to add a photo or file.",
+    "Tap Format with AI. Check each question, tick the correct answer, and tap Save to my bank. Saved questions appear in Quiz.",
+    "To share with a friend: type a passphrase, tap Share my MCQs, and send the code by WhatsApp or email. Give your friend the passphrase separately. They paste the code under Import.",
+    "To contribute to the shared pool, tap Send my MCQs to the author. Accepted questions are published to everyone after review."
+   ]
+  },
+  {
+   "title": "9. Print or save as PDF",
+   "steps": [
+    "Under any Sahayak answer tap 🖨, then choose Save as PDF or a printer.",
+    "For MCQs: Sahayak → 📚 → Print / PDF.",
+    "Printing the whole database needs an unlock key. Tap Request a key to email the author, paste the key you receive, and tap Unlock. Keys expire automatically."
+   ]
+  },
+  {
+   "title": "10. TA Locker: your private document locker",
+   "steps": [
+    "Open TA Locker and create your passphrase (8 or more characters). Write it down somewhere safe - nobody can reset it.",
+    "Tap a locker tab (for example Doctor or Insurance), then tap Add and pick what you want to store, such as 'MBBS degree certificate'.",
+    "Take a photo of the document with the camera, or attach a file. Tap 'Fill automatically from a photo' if you want AI to read the details, then check every field.",
+    "Add the expiry or renewal date. TA Locker will remind you before it is due.",
+    "Tap Save. Your Home tab now shows what needs attention.",
+    "To send something: tick the items (or open a locker) and tap Send. Choose locked with a password or not locked, pick WhatsApp, email or any app.",
+    "Tap ⚙ → Save encrypted backup now and then, and keep the file in a safe place."
+   ]
+  },
+  {
+   "title": "11. TA Locker: Health: investigations and trends",
+   "steps": [
+    "Open the Health locker and tap Add → Investigations (blood count, lipid, thyroid, HbA1c and others).",
+    "Type results one per line as: Test | value | unit | normal range - for example Haemoglobin | 13.2 | g/dL | 13-17. Or let AI read the report photo.",
+    "The Recent investigations card shows the latest value of each test, marks High or Low against the range printed on your report, and shows the change from the earlier result.",
+    "Tap the person button on that card to see the whole family. TA Locker does not diagnose - discuss results with your doctor."
+   ]
+  },
+  {
+   "title": "12. TA Locker: Send documents by WhatsApp or email",
+   "steps": [
+    "Tick items, or open a locker, or go to Home and tap Send documents.",
+    "Choose what to send: selected items, what is shown, the whole locker, or everything for that person. Pick a year (for income tax, the assessment year) to send only that year.",
+    "🔒 Locked with a password: one encrypted .talocker file. Give the password to the receiver separately. They open it in TA Locker.",
+    "📂 Not locked: normal files (optionally one ZIP) with an index sheet. Anyone can read them, so use it for an auditor, bank or office. Saved passwords are never included in an unlocked send.",
+    "Tap Choose app and send, then pick WhatsApp, Gmail or any app."
+   ]
+  },
+  {
+   "title": "13. TA Locker: Ask AI about your records (optional)",
+   "steps": [
+    "On Home tap Ask. Choose the records of one person or the whole family.",
+    "Use a quick prompt - What needs attention? What am I missing? Explain my results - or type your own question.",
+    "Only titles, dates, details and test results are sent to Gemini. Passwords, files and photos never are. Numbers and notes are sent only if you tick the box.",
+    "To explain one document: open the item and tap 🧠 Explain / Summarise (needs an attached photo or PDF)."
+   ]
+  },
+  {
+   "title": "14. TA Locker: Backup and moving to a new phone",
+   "steps": [
+    "⚙ → Save encrypted backup creates a .tlbackup file with every person, locker and file. It still needs your passphrase.",
+    "Copy it to a safe place (your computer, or a cloud drive - it is encrypted).",
+    "On the new phone install TA Locker, tap Restore backup on the first screen, choose the file and enter your passphrase.",
+    "Android's automatic cloud backup is switched off for this app on purpose, so a backup file is the only way to move your data."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is Sahayak free?",
+   "a": "Yes. Offline models and the free cloud options cost nothing. Paid options (such as Claude Haiku) use your own key and your own account."
+  },
+  {
+   "q": "Does it work without internet?",
+   "a": "Yes, once a model is downloaded to your phone. Internet is only needed to download models, to use cloud brains, and to sync the model list."
+  },
+  {
+   "q": "Which model should I choose?",
+   "a": "Start with Gemma 4 E2B: it runs on most recent phones and reads photos and speech. If your phone has 8 GB+ RAM and you want better answers, try Gemma 4 E4B or Phi-4 mini. For very old phones use Qwen 3 0.6B or Qwen 2.5 1.5B."
+  },
+  {
+   "q": "How much storage do models need?",
+   "a": "From about 0.7 GB (Qwen 3 0.6B) to about 4 GB (Gemma 4 E4B, Phi-4 mini). Keep roughly 25% more free space than the download size."
+  },
+  {
+   "q": "The download stopped or is slow.",
+   "a": "Stay on Wi-Fi and keep the app open. It resumes automatically after a drop. If it fails repeatedly, tap Download again, then try Sync now to get a newer download link."
+  },
+  {
+   "q": "Why can't it read my photo or voice?",
+   "a": "Only models marked 📷 or 🎙 can. Gemma 4 does both. If your current model cannot, switch to Gemma 4 or add a Gemini key."
+  },
+  {
+   "q": "Is my data sent anywhere?",
+   "a": "With an offline model, nothing leaves your phone. With a cloud brain, what you type or attach goes directly from your phone to that provider. With a PC brain, it goes to your own PC. We never receive it. Do not enter patient names or identifiers."
+  },
+  {
+   "q": "Can the AI be wrong?",
+   "a": "Yes. It is an educational aid, not medical advice. Always check doses against a current source and your hospital protocol. Tap ⚑ under any answer to report a bad one."
+  },
+  {
+   "q": "What does the warning about a changed provider address mean?",
+   "a": "The model list now points a provider you saved a key for at a different web address. The provider is switched off until you check the address and tap Trust this address."
+  },
+  {
+   "q": "How do I delete my data?",
+   "a": "Sahayak → ❓ → Delete chats & memory, or Remove my API keys. Uninstalling the app removes everything."
+  },
+  {
+   "q": "How do I contact support?",
+   "a": "Sahayak → ❓ → Email support. It opens an email to the developer with your app version filled in. Your chats are not attached."
+  },
+  {
+   "q": "Who can see the MCQs I add?",
+   "a": "Only you, until you share them. Friends see them only if you send them a code. The shared pool contains only questions the author has reviewed and published."
+  },
+  {
+   "q": "What is an unlock key?",
+   "a": "A code from the author that unlocks printing the whole MCQ database for a limited time, then it locks again. Request one with the Request a key button."
+  },
+  {
+   "q": "TA Locker: What is TA Locker?",
+   "a": "A free app that keeps your important documents - credentials, insurance, tax, assets, health, passwords and photos - encrypted on your phone under one passphrase, with reminders and safe sharing."
+  },
+  {
+   "q": "TA Locker: Who is it for?",
+   "a": "Doctors first (it includes registration, NMC, CME and faculty papers), but anyone can use it for personal, family, tax, insurance and health documents."
+  },
+  {
+   "q": "TA Locker: Is it really free?",
+   "a": "Yes. There is no subscription and no advertising. The optional AI features use your own Google Gemini key, which Google may bill or limit under its own terms."
+  },
+  {
+   "q": "TA Locker: Do I need an account or internet?",
+   "a": "No account, no sign-up. Everything works offline. The internet is used only if you press an AI button."
+  },
+  {
+   "q": "TA Locker: Where are my documents stored?",
+   "a": "Only on your phone, in the app's private storage, encrypted. They are not uploaded to Team Anaesthesia or any server of ours."
+  },
+  {
+   "q": "TA Locker: How is it protected?",
+   "a": "Records, scans and photos are encrypted with AES-256-GCM. The key is wrapped by your passphrase using PBKDF2-SHA256 with 310,000 rounds. The app locks when idle, when you leave it, and after repeated wrong tries it makes you wait."
+  },
+  {
+   "q": "TA Locker: I forgot my passphrase. Can you reset it?",
+   "a": "No. Nobody, including us, can open or reset it. That is what keeps your data private. Restore a backup if you have one and remember the passphrase it was made with."
+  },
+  {
+   "q": "TA Locker: Can I change my passphrase?",
+   "a": "Yes: ⚙ → Change passphrase. You need the current one."
+  },
+  {
+   "q": "Where is the TA Locker privacy policy and help?",
+   "a": "Inside TA Locker tap the ? button. Online: https://harik80-code.github.io/team-anaesthesia-privacy/talocker/"
+  }
+ ]
+}
